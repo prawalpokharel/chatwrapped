@@ -1,0 +1,6 @@
+graft tests
+graft examples
+include docs/make_demo_gif.py
+global-exclude __pycache__ *.py[cod] .DS_Store
+graft LICENSES
+graft scripts

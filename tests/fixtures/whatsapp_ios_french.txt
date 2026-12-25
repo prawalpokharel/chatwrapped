@@ -1,0 +1,5 @@
+[01/03/2025 09:00:00] Chloé: salut
+[01/03/2025 09:04:00] Hugo: ‎image absente
+[01/03/2025 09:05:00] Hugo: ‎vidéo absente
+[01/03/2025 09:06:00] Chloé: ‎GIF omis
+[01/03/2025 09:07:00] Chloé: la photo est absente du dossier

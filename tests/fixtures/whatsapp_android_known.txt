@@ -1,0 +1,16 @@
+01/03/2026, 09:00 - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. Learn more.
+01/03/2026, 09:00 - Ana created group "Trip"
+01/03/2026, 09:00 - Ana: good morning 😂
+01/03/2026, 09:01 - Ben: morning 😂😂
+01/03/2026, 09:05 - Ana: coffee later?
+01/03/2026, 09:06 - Cy: <Media omitted>
+01/03/2026, 20:00 - Ben: coffee was great coffee
+01/03/2026, 20:03 - Ana: yes ❤️
+02/03/2026, 01:30 - Cy: anyone awake
+02/03/2026, 01:31 - Cy: I cannot sleep
+02/03/2026, 01:40 - Ben: go to bed 😂
+03/03/2026, 12:00 - Ana: lunch?
+03/03/2026, 12:02 - Ben: This is a much longer message
+that continues on a second line with many extra words in it
+05/03/2026, 12:00 - Ana: hello?
+05/03/2026, 12:00 - Ben left
